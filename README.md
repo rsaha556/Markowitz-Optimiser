@@ -36,6 +36,4 @@ yfinance, pandas, numpy, matplotlib
 Open in Google Colab or Jupyter Notebook:
 pip install yfinance pandas numpy matplotlib
 
-## How to run
-Open in Google Colab or Jupyter Notebook:
-pip install yfinance pandas numpy matplotlib
+
