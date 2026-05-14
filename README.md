@@ -10,12 +10,12 @@ as the daily risk-free rate.
 
 ## Key findings
 - Best Sharpe Ratio: 1.12
-- Best Annualised Return: 41.10%%
+- Best Annualised Return: 41.10%
 - Best Annualised Volatility: 34.38%
 - Optimal weights:
-  - Apple: 12.12%%
-  - Microsoft: 40.23%%
-  - Google: 14.29%%
+  - Apple: 12.12%
+  - Microsoft: 40.23%
+  - Google: 14.29%
   - Tesla: 1.14%% [Tesla received minimal allocation due to its high volatility relative to return over the 2020-2025 period]
   - JPMorgan: 32.22%
   
